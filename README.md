@@ -1,4 +1,4 @@
-#  SQL Preparation Roadmap for MAANG Senior Data Engineers 
+#  SQL Preparation Roadmap for Senior Data Engineers Roles
 ( I will be using Postgres SQL to learn SQL problmes)
 
 Across candidate debriefs and MAANG Data Engineering interview rubrics (Meta, Netflix, Amazon, Google, Apple), Senior Data Engineer SQL rounds test two layers simultaneously: **complex analytical query construction** (window functions, sessionization, cohorts, hierarchical CTEs) and **production-grade data engineering correctness** (deduplication, `NULL`-safe anti-joins, SCD Type 2 / interval logic, and single-pass execution without self-join blowups).

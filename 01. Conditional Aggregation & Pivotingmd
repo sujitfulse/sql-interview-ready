@@ -1,0 +1,13 @@
+Order	Topic	Key Postgres Constructs & Functions	Must-Know Problem Archetypes	Real-Life Data Engineering Use Case
+
+| Order | Topic | Key Postgres Constructs & Functions | Must-Know Problem Archetypes | Real-Life Data Engineering Use Case |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | **Conditional Aggregation & Pivoting** | `FILTER (WHERE ...)`, `CASE WHEN`, `COALESCE`, `NULLIF` | Multi-metric rollups in a single table scan; conditional conversion rates; safe division by zero | Computing daily active users, failed jobs, and retry counts across multiple pipelines in a single warehouse pass |
+
+| Order | LC # | Problem | Difficulty | Pattern | Real-Life Data Engineering Use Case |
+|---:|---:|---|---|---|---|
+| 1 | LC 1179 | [Reformat Department Table](https://leetcode.com/problems/reformat-department-table/) | Easy | Pivot rows into columns with conditional aggregation: `MAX(CASE WHEN ...)` or PostgreSQL `FILTER` | Transform long-format monthly metrics into a wide reporting table |
+| 2 | LC 1211 | [Queries Quality and Percentage](https://leetcode.com/problems/queries-quality-and-percentage/) | Easy | Calculate conditional percentages with `AVG(CASE WHEN ...)` or conditional `SUM` divided by `COUNT` | Calculate SLA-breach rates, error percentages, and quality scores by pipeline |
+| 3 | LC 1193 | [Monthly Transactions I](https://leetcode.com/problems/monthly-transactions-i/) | Medium | Compute several conditional counts and sums per group in one aggregation | Report total and approved payment counts and volumes by region and month |
+| 4 | LC 1174 | [Immediate Food Delivery II](https://leetcode.com/problems/immediate-food-delivery-ii/) | Medium | Isolate each customer’s first event, then calculate a conditional rate | Measure first-order SLA adherence or day-one onboarding success by cohort |
+| 5 | LC 1934 | [Confirmation Rate](https://leetcode.com/problems/confirmation-rate/) | Medium | Preserve all parent rows with a `LEFT JOIN`; count matching events and handle zero denominators with `NULLIF` and `COALESCE` | Calculate signup-to-verification conversion, including users with no attempts |
